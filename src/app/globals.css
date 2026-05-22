@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+:root {
+  --navy: #1B3B66;
+  --navy-light: #243560;
+  --cream: #F5F0EB;
+  --warm-gray: #EEEEEE;
+  --text-dark: #2C2C2C;
+  --text-muted: #6B6B6B;
+}
+
+@theme inline {
+  --color-navy: var(--navy);
+  --color-navy-light: var(--navy-light);
+  --color-cream: var(--cream);
+  --color-warm-gray: var(--warm-gray);
+  --font-sans: var(--font-sora), sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  background: #ffffff;
+  color: var(--text-dark);
+  font-family: var(--font-sora), sans-serif;
+  overflow-x: hidden;
+  /* eliminate 300ms tap delay & blue flash on mobile */
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-font-smoothing: antialiased;
+}
